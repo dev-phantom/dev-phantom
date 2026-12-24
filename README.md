@@ -1,126 +1,79 @@
-<h1 align="center">👋 Hey, I'm Dev-Phantom</h1>
+# Elimihele God's Favour
 
-<p align="center">
-  <i>Phantom Software Engineer • Open Source Developer • Web Alchemist • Research Enthusiast</i>
-</p>
+I'm a senior frontend developer who also works across the stack, mostly in React, TypeScript, Next.js and Node.js. I've been building for the web since 2018. Online I go by dev.phantom.
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=00F58A&center=true&vCenter=true&width=600&lines=Code+in+silence%2C+deploy+in+light.;Research+like+a+scientist.;Mastering+math+one+equation+at+a+time.;Let's+build+the+future..." />
-</p>
+[Portfolio](https://dev-phantom.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/devphantomfavour) · [Resume](https://drive.google.com/file/d/1bWriwDGVeZDfC5e21DHeEvweb1QREcvG/view?usp=sharing) · [Email](mailto:godsfavour1975@gmail.com)
 
----
-
-### 👨‍🚀 Who Am I?
-
-I’m a passionate **open source software engineer** focused on building **developer tools**, scalable systems, and clean user experiences.
-
-🧪 I experiment like a researcher  
-⚙️ I build like an engineer  
-🌍 I collaborate with community in mind  
-
-From blazing-fast APIs to polished React interfaces and well-documented OSS tools, I care deeply about **clarity, performance, and long-term impact**.
-
----
-
-### 🚀 Featured Projects
+## Projects
 
 <table>
   <tr>
     <td width="45%">
-      <a href="https://jetstart.site">
-        <img src="https://res.cloudinary.com/phantom1245/image/upload/v1766862869/Screenshot_901_ga28zc.png" width="100%" />
-      </a>
+      <a href="https://jetstart.netlify.app/"><img src="https://res.cloudinary.com/phantom1245/image/upload/f_auto,q_auto,w_960/v1779278974/portfolio/Screenshot_2851_eurzst.png" alt="JetStart website" width="100%" /></a>
     </td>
     <td>
-      <h4>JetStart ⚡</h4>
-      Wireless, fast Android development using <b>Kotlin & Jetpack Compose</b> — works in <b>any IDE</b> with support for multiple emulators.<br/><br/>
-      <b>Why JetStart?</b><br/>
-      • No heavy Android Studio dependency<br/>
-      • Wireless & fast setup<br/>
-      • IDE-agnostic workflow<br/><br/>
-      <b>Tech:</b> Kotlin • Jetpack Compose • Node.js • TypeScript<br/>
-      <a href="https://jetstart.site">🌐 Website</a> • 
-      <a href="https://github.com/dev-phantom/JetStart">📂 Code</a>
+      <h3>JetStart</h3>
+      Hot reload for Android. Edit a Jetpack Compose screen and the change appears in the running app over Wi-Fi, without a full rebuild or reinstall. It works from any editor.
+      <br /><br />
+      <code>npm install -g @jetstart/cli</code>
+      <br /><br />
+      TypeScript, Kotlin, WebSockets
+      <br />
+      <a href="https://jetstart.netlify.app/">Website</a> · <a href="https://github.com/dev-phantom/jetstart">Code</a>
     </td>
   </tr>
-
   <tr>
     <td>
-      <a href="https://phantom-request-docs.netlify.app">
-        <img src="https://dev-phantom.netlify.app/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fphantom1245%2Fimage%2Fupload%2Fv1736969278%2Fportfolio%2FScreenshot_473_po9p3x.png&w=640&q=75" width="100%"/>
-      </a>
+      <a href="https://www.gistnode.com/"><img src="https://dev-phantom.netlify.app/projects/gistnode-960.webp" alt="Gistnode website" width="100%" /></a>
     </td>
     <td>
-      <h4>Phantom Request</h4>
-      Effortless HTTP requests in one line of code, designed for developers who value simplicity and speed.<br/><br/>
-      <b>Tech:</b> TypeScript • Docusaurus • Tailwind<br/>
-      <a href="https://phantom-request-docs.netlify.app">🌐 Preview</a> • 
-      <a href="https://github.com/dev-phantom/phantom-request">📂 Code</a>
+      <h3>Gistnode</h3>
+      A private messaging app for Windows, macOS and Linux, with end-to-end encrypted chats, groups, voice notes and calls.
+      <br /><br />
+      Kotlin, Compose Multiplatform, Ktor
+      <br />
+      <a href="https://www.gistnode.com/">Website</a>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <a href="https://agrifusion-ai.web.app/"><img src="https://res.cloudinary.com/phantom1245/image/upload/f_auto,q_auto,w_960/v1779278976/portfolio/Screenshot_2848_kyrruq.png" alt="VisionSolve website" width="100%" /></a>
+    </td>
+    <td>
+      <h3>VisionSolve</h3>
+      An AI tutor for maths and science. Point your camera at a problem, ask about it out loud, and it talks you through the solution.
+      <br /><br />
+      React, TypeScript, Firebase, Gemini Live API
+      <br />
+      <a href="https://agrifusion-ai.web.app/">Website</a> · <a href="https://github.com/dev-phantom/VisionSolve">Code</a>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <a href="https://dev-phantom.netlify.app/phantom-shoes/"><img src="https://dev-phantom.netlify.app/projects/phantom-shoes-960.webp" alt="Phantom Shoes concept store" width="100%" /></a>
+    </td>
+    <td>
+      <h3>Phantom Shoes</h3>
+      A concept store for a made-up sneaker brand, built without a framework.
+      <br /><br />
+      HTML, CSS, JavaScript
+      <br />
+      <a href="https://dev-phantom.netlify.app/phantom-shoes/">Website</a>
     </td>
   </tr>
 </table>
 
-<details>
-  <summary>✨ More Projects</summary>
+Also worth a look: [Phantom Request](https://phantom-request-docs.netlify.app/), an npm library for making HTTP requests in one line ([code](https://github.com/dev-phantom/phantom-request)), [AgriFusion](https://agrifusionai.vercel.app/), a platform for African farmers, and [Verdura Nexus](https://verdura-nexus.netlify.app/), which turns a message into a virtual plant you can share ([code](https://github.com/dev-phantom/verdura-nexus)).
 
-  | | |
-  |---|---|
-  | [JetStart](https://jetstart.site) | [Verdura Nexus](https://verdura-nexus.netlify.app/) |
-  | [Nome’s Travel](https://nomes-travels.netlify.app) | [Acctprime](https://acctprime.netlify.app) |
-  | [Investments One](https://investments-one.netlify.app) | [Swifty Config](https://swifty-config.netlify.app) |
-  | [Music Player](https://phantom-music.netlify.app) | [Phantom Rentals](https://phantom-hotel.netlify.app) |
-  | [Nounite](https://nounite.netlify.app) |  |
+## What I use
 
-### 📂 Explore More
+<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,nodejs,express,postgres,mongodb,prisma,firebase,kotlin,threejs,git" alt="TypeScript, JavaScript, React, Next.js, Tailwind CSS, Node.js, Express, PostgreSQL, MongoDB, Prisma, Firebase, Kotlin, Three.js and Git" />
 
-🔗 [Portfolio](https://dev-phantom.netlify.app)  
-📄 [Resume](https://drive.google.com/file/d/1Btmt92tNCLEk3DQLUk2jpAUIoi3M2nZN/view)  
-🔨 [All Projects](https://dev-phantom.netlify.app/Projects)
+## Commits
 
-</details>
-
----
-
-### 📊 GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=dev-phantom&theme=tokyonight&hide_border=true" height="180"/>
-</div>
-
-<div align="center">
-  <a href="https://commit-history.com/dev-phantom">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://commit-history.com/embed/dev-phantom?theme=dark" />
-      <img alt="dev-phantom's commit history" src="https://commit-history.com/embed/dev-phantom" />
-    </picture>
-  </a>
-</div>
----
-
-### 🏆 Open Source Wall of Fame
-
-- ⚡ **JetStart** – Wireless Android development for any IDE.
-- 🔧 **phantom-request** – Effortless HTTP for the web.
-- 🧩 **Swifty Config** – Plug-and-play configuration manager.
-- 🗃️ **Verdura Nexus** – API proxy playground.
-
-> Know a cool project that should be here? [Let’s collaborate](https://wa.link/6y2rtn) 🤝
-
----
-
-### 🧰 Tech Stack & Tools
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,nodejs,postgres,prisma,python,tensorflow,git,figma,vscode,docker,firebase,github,kotlin,linux,mongodb,netlify,npm,supabase" />
-</div>
-
----
-
-### 🤝 Let’s Connect
-
-[![Twitter](https://img.shields.io/badge/-@phantom_favour-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://mobile.twitter.com/phantom_favour)
-[![GitHub](https://img.shields.io/badge/-dev--phantom-181717?style=for-the-badge&logo=github)](https://github.com/dev-phantom)
-
----
-
-> 🧠 *“Build beautifully. Code fearlessly. Learn endlessly.”*
+<a href="https://commit-history.com/dev-phantom">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://commit-history.com/embed/dev-phantom?theme=dark" />
+    <img alt="dev-phantom's commit history" src="https://commit-history.com/embed/dev-phantom" />
+  </picture>
+</a>
