@@ -9,7 +9,7 @@ I'm a senior frontend developer who also works across the stack, mostly in React
 <table>
   <tr>
     <td width="45%">
-      <a href="https://jetstart.netlify.app/"><img src="https://res.cloudinary.com/phantom1245/image/upload/f_auto,q_auto,w_960/v1779278974/portfolio/Screenshot_2851_eurzst.png" alt="JetStart website" width="100%" /></a>
+      <a href="https://jetstart.netlify.app/"><img src="https://dev-phantom.netlify.app/projects/jetstart-960.webp" alt="JetStart website" width="100%" /></a>
     </td>
     <td>
       <h3>JetStart</h3>
@@ -28,7 +28,7 @@ I'm a senior frontend developer who also works across the stack, mostly in React
     </td>
     <td>
       <h3>Gistnode</h3>
-      A private messaging app for Windows, macOS and Linux, with end-to-end encrypted chats, groups, voice notes and calls.
+      A private messaging app for Android, Windows, macOS and Linux, with end-to-end encrypted chats, groups, voice notes and calls.
       <br /><br />
       Kotlin, Compose Multiplatform, Ktor
       <br />
@@ -37,7 +37,7 @@ I'm a senior frontend developer who also works across the stack, mostly in React
   </tr>
   <tr>
     <td>
-      <a href="https://agrifusion-ai.web.app/"><img src="https://res.cloudinary.com/phantom1245/image/upload/f_auto,q_auto,w_960/v1779278976/portfolio/Screenshot_2848_kyrruq.png" alt="VisionSolve website" width="100%" /></a>
+      <a href="https://visionsolve.vercel.app/"><img src="https://dev-phantom.netlify.app/projects/visionsolve-960.webp" alt="VisionSolve website" width="100%" /></a>
     </td>
     <td>
       <h3>VisionSolve</h3>
@@ -45,25 +45,38 @@ I'm a senior frontend developer who also works across the stack, mostly in React
       <br /><br />
       React, TypeScript, Firebase, Gemini Live API
       <br />
-      <a href="https://agrifusion-ai.web.app/">Website</a> · <a href="https://github.com/dev-phantom/VisionSolve">Code</a>
+      <a href="https://visionsolve.vercel.app/">Website</a> · <a href="https://github.com/dev-phantom/VisionSolve">Code</a>
     </td>
   </tr>
   <tr>
     <td>
-      <a href="https://dev-phantom.netlify.app/phantom-shoes/"><img src="https://dev-phantom.netlify.app/projects/phantom-shoes-960.webp" alt="Phantom Shoes concept store" width="100%" /></a>
+      <a href="https://phantom-shoes.netlify.app/"><img src="https://dev-phantom.netlify.app/projects/phantom-shoes-960.webp" alt="Phantom Shoes concept store" width="100%" /></a>
     </td>
     <td>
       <h3>Phantom Shoes</h3>
-      A concept store for a made-up sneaker brand, built without a framework.
+      A concept store for a made-up shoe brand, with eight shoes, a release calendar and a checkout, built without a framework.
       <br /><br />
       HTML, CSS, JavaScript
       <br />
-      <a href="https://dev-phantom.netlify.app/phantom-shoes/">Website</a>
+      <a href="https://phantom-shoes.netlify.app/">Website</a>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <a href="https://phantom-music.netlify.app/"><img src="https://dev-phantom.netlify.app/projects/phantom-music-960.webp" alt="Phantom Music cassette player" width="100%" /></a>
+    </td>
+    <td>
+      <h3>Phantom Music</h3>
+      A cassette player for your own songs, with lyrics and a mixer that blends one track into the next. No framework here either.
+      <br /><br />
+      HTML, CSS, JavaScript
+      <br />
+      <a href="https://phantom-music.netlify.app/">Website</a> · <a href="https://github.com/dev-phantom/phantom-music">Code</a>
     </td>
   </tr>
 </table>
 
-Also worth a look: [Phantom Request](https://phantom-request-docs.netlify.app/), an npm library for making HTTP requests in one line ([code](https://github.com/dev-phantom/phantom-request)), [AgriFusion](https://agrifusionai.vercel.app/), a platform for African farmers, and [Verdura Nexus](https://verdura-nexus.netlify.app/), which turns a message into a virtual plant you can share ([code](https://github.com/dev-phantom/verdura-nexus)).
+Also worth a look: [Swifty Config](https://swifty-config.netlify.app/), where you can try the project scaffolder right on the page, [Phantom Request](https://phantom-request-docs.netlify.app/), an npm library for making HTTP requests in one line ([code](https://github.com/dev-phantom/phantom-request)), [AgriFusion](https://agrifusionai.vercel.app/), a platform for African farmers, and [Verdura Nexus](https://verdura-nexus.netlify.app/), which turns a message into a virtual plant you can share ([code](https://github.com/dev-phantom/verdura-nexus)).
 
 ## What I use
 
